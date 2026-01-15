@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Wireless Bluetooth Headphones",
+    "price": 59.99,
+    "description": "High-quality wireless headphones with noise cancellation.",
+    "rating": "4.5",
+    "images": [
+      { "image": "https://example.com/images/headphone1.jpg" },
+      { "image": "https://example.com/images/headphone2.jpg" }
+    ],
+    "category": "Electronics",
+    "seller": "TechStore Inc.",
+    "stocks": 25,
+    "numberOfReviews": 2,
+    "reviews": [
+      {
+        "name": "John Doe",
+        "rating": "5",
+        "comment": "Excellent sound quality!"
+      },
+      {
+        "name": "Jane Smith",
+        "rating": "4",
+        "comment": "Very comfortable but battery could be better."
+      }
+    ],
+    "createdAt": "2025-01-01T10:00:00.000Z"
+  },
+  {
+    "name": "Men's Running Shoes",
+    "price": 89.99,
+    "description": "Lightweight running shoes designed for daily workouts.",
+    "rating": "4.2",
+    "images": [
+      { "image": "https://example.com/images/shoes1.jpg" }
+    ],
+    "category": "Clothes/Shoes",
+    "seller": "FitWear",
+    "stocks": 40,
+    "numberOfReviews": 1,
+    "reviews": [
+      {
+        "name": "Alex Brown",
+        "rating": "4",
+        "comment": "Good grip and very comfortable."
+      }
+    ],
+    "createdAt": "2025-01-02T12:30:00.000Z"
+  },
+  {
+    "name": "Organic Green Tea",
+    "price": 12.5,
+    "description": "100% organic green tea leaves for a healthy lifestyle.",
+    "rating": "4.8",
+    "images": [
+      { "image": "https://example.com/images/greentea.jpg" }
+    ],
+    "category": "Food",
+    "seller": "Healthy Farms",
+    "stocks": 100,
+    "numberOfReviews": 3,
+    "reviews": [
+      {
+        "name": "Emily Rose",
+        "rating": "5",
+        "comment": "Fresh and soothing taste."
+      },
+      {
+        "name": "Michael Lee",
+        "rating": "5",
+        "comment": "Great quality, will buy again."
+      },
+      {
+        "name": "Sara Khan",
+        "rating": "4",
+        "comment": "Nice aroma but slightly expensive."
+      }
+    ],
+    "createdAt": "2025-01-03T09:15:00.000Z"
+  },
+  {
+    "name": "JavaScript for Beginners",
+    "price": 29.99,
+    "description": "A complete beginner-friendly guide to JavaScript programming.",
+    "rating": "4.6",
+    "images": [
+      { "image": "https://example.com/images/jsbook.jpg" }
+    ],
+    "category": "Book",
+    "seller": "BookWorld",
+    "stocks": 60,
+    "numberOfReviews": 2,
+    "reviews": [
+      {
+        "name": "David Miller",
+        "rating": "5",
+        "comment": "Very easy to understand explanations."
+      },
+      {
+        "name": "Sophia Wilson",
+        "rating": "4",
+        "comment": "Great book but needs more examples."
+      }
+    ],
+    "createdAt": "2025-01-04T14:45:00.000Z"
+  },
+  {
+    "name": "Yoga Mat",
+    "price": 24.99,
+    "description": "Non-slip yoga mat perfect for home and gym workouts.",
+    "rating": "4.3",
+    "images": [
+      { "image": "https://example.com/images/yogamat.jpg" }
+    ],
+    "category": "Sports",
+    "seller": "ActiveLife",
+    "stocks": 70,
+    "numberOfReviews": 1,
+    "reviews": [
+      {
+        "name": "Chris Evans",
+        "rating": "4",
+        "comment": "Good cushioning and grip."
+      }
+    ],
+    "createdAt": "2025-01-05T08:20:00.000Z"
+  }
+]
