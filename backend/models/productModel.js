@@ -3,9 +3,10 @@ const mongoose = require('mongoose')
 const productScheema = new mongoose.Schema({
     name:{
         type:String,
-        requied:[true,"Please enter product name"],
+        required:[true,"Please enter product name"],
         trim:true,
-        maxLength:[50,"Product name cannot exceed 50 characters"]
+        maxLength:[50,"Product name cannot exceed 50 characters"],
+        unique:true
     },
     price:{
         type:Number,
@@ -13,7 +14,7 @@ const productScheema = new mongoose.Schema({
     },
     description:{
         type:String,
-        requied:[true,"Please enter product description"]
+        required:[true,"Please enter product description"]
     },
     rating:{
         type:String,
@@ -23,13 +24,13 @@ const productScheema = new mongoose.Schema({
         {
             image:{
                 type:String,
-                requied:true
+                required:true
             }
         }
     ],
     category:{
         type:String,
-        requied:[true,"Please enter product category"],
+        required:[true,"Please enter product category"],
         enum:{
             values:[
                 'Electronics',
@@ -44,11 +45,11 @@ const productScheema = new mongoose.Schema({
     },
     seller:{
         type:String,
-        requied:[true,"Please enter product seller"]
+        required:[true,"Please enter product seller"]
     },
     stocks:{
         type:Number,
-        requied:[true, "Please enter product stock"],
+        required:[true, "Please enter product stock"],
         maxLength:[50,"product stocks cannot exceed 50"]
     },
     numberOfReviews:{
@@ -59,15 +60,15 @@ const productScheema = new mongoose.Schema({
         {
             name:{
                 type:String,
-                requied:true
+                required:true
             },
             rating:{
                 type:String,
-                requied:true
+                required:true
             },
             comment:{
                 type:String,
-                requied:true
+                required:true
             }
         }
     ],

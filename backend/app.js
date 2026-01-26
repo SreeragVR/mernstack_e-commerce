@@ -5,8 +5,10 @@ const app = express()
 
 app.use(express.json())
 app.use(express.urlencoded({extended:true}))
-app.use(errorMiddleware)
+app.set('query parser', 'extended');
 
 app.use('/api/v1',products)
+
+app.use(errorMiddleware)
 
 module.exports = app
